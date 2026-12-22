@@ -45,7 +45,7 @@ function retrato(x, y, px, { animBoca = "" } = {}) {
   s += rect(x - 2, y - 2, ancho + 4, alto + 4, "#0e1230");
   s += rect(x, y, ancho, alto, "#26306e");
   // pequeño fondo a rayas
-  for (let i = 0; i < RETRATO.length; i += 4) s += rect(x, y + i * px, ancho, px * 2, "#2b367a");
+  for (let i = 0; i < RETRATO.length; i += 2) s += rect(x, y + i * px, ancho, px, "#2b367a");
   s += sprite(RETRATO, PALETA_PERSONAJE, { x, y, px });
   s += `<g class="parpado">${sprite(PARPADO, PALETA_PERSONAJE, { x, y, px })}</g>`;
   if (animBoca) s += `<g opacity="0">${animBoca}${sprite(BOCA, PALETA_PERSONAJE, { x, y, px })}</g>`;
@@ -127,7 +127,7 @@ export function dialogo(lineas, apodo) {
     tiempos.push(b);
   }
   const animBoca = `<animate attributeName="opacity" dur="${total}s" repeatCount="indefinite" calcMode="discrete" values="${val.join(";")}" keyTimes="${tiempos.map(kt).join(";")}"/>`;
-  s += retrato(28, 28, 4, { animBoca });
+  s += retrato(28, 28, 8, { animBoca });
 
   s += T(apodo, xT, 22, { fill: AMARILLO });
   s += punteada(xT, W - 24, 42, "#6f7bd6");
@@ -157,10 +157,10 @@ export function dialogo(lineas, apodo) {
 /* ========================= Hoja de personaje ========================= */
 export function hojaJugador(j) {
   let s = "";
-  s += retrato(32, 32, 5);
-  s += T(j.apodo, 118, 218, { alinear: "centro", fill: AMARILLO });
+  s += retrato(32, 32, 10);
+  s += T(j.apodo, 112, 216, { alinear: "centro", fill: AMARILLO });
   for (let i = 0; i < 5; i++) {
-    s += `<g class="late" style="animation-delay:-${(i * 0.18).toFixed(2)}s">${icono("corazon", 52 + i * 28, 246, 3)}</g>`;
+    s += `<g class="late" style="animation-delay:-${(i * 0.18).toFixed(2)}s">${icono("corazon", 44 + i * 28, 244, 3)}</g>`;
   }
 
   const xL = 236;
@@ -425,7 +425,7 @@ export function continuar() {
   s += `<g class="parpadeo">${T("Envía un mensaje para seguir la aventura", W / 2, 124, { alinear: "centro", fill: BLANCO })}</g>`;
   s += T("▼ Elige una opción ▼", W / 2, 166, { alinear: "centro", fill: CIAN });
   // el personaje esperando y una moneda girando
-  s += sprite(DE_PIE, PALETA_PERSONAJE, { x: 44, y: H - 6 - DE_PIE.length * 3, px: 3 });
+  s += sprite(DE_PIE, PALETA_PERSONAJE, { x: 64, y: 120, px: 4 });
   s += `<g class="salto">${icono("moneda", 736, 150, 5)}</g>`;
   return documento(W, H, s, {
     titulo: "¿Continuar? Envía un mensaje para seguir la aventura. Elige una opción: LinkedIn o correo.",

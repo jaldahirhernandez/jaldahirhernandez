@@ -180,19 +180,19 @@ function suelo() {
 }
 
 function personaje() {
-  const x = 16;
-  const px = 3; // el personaje tiene más detalle que el escenario
+  const x = 96;
+  const px = P;
   const alto = CARRERA[0].mapa.length * px;
   let s = `<g>`;
   // sombra en el suelo
-  s += `<g class="sombra">${rect(x + 16, SUELO, 72, P, "#2b6f2f")}</g>`;
+  s += `<g class="sombra">${rect(x + P * 2, SUELO, P * 11, P, "#2b6f2f")}</g>`;
   CARRERA.forEach((cuadro, i) => {
-    const y = SUELO - alto - (cuadro.arriba ? px * 2 : 0);
+    const y = SUELO - alto - (cuadro.arriba ? px : 0);
     s += `<g class="cuadro c${i}">${sprite(cuadro.mapa, PALETA_PERSONAJE, { x, y, px })}</g>`;
   });
   // polvo detrás de los pies
   for (let i = 0; i < 3; i++) {
-    s += `<g class="polvo" style="animation-delay:-${(i * 0.2).toFixed(1)}s">${rect(x + P, SUELO - P * 2, P * 2, P * 2, "#f0d9b5")}${rect(x + P * 2, SUELO - P * 3, P, P, "#f0d9b5")}</g>`;
+    s += `<g class="polvo" style="animation-delay:-${(i * 0.2).toFixed(1)}s">${rect(x - P, SUELO - P * 2, P * 2, P * 2, "#f0d9b5")}${rect(x, SUELO - P * 3, P, P, "#f0d9b5")}</g>`;
   }
   return s + `</g>`;
 }

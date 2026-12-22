@@ -21,7 +21,7 @@ Si un texto no cabe en su ventana, el generador se detiene y te dice cuál acort
 |---|---|
 | `datos.mjs` | Todo el contenido del perfil |
 | `pixel.mjs` | Fuente pixelada de 5x7, sprites, ventanas y armado del SVG |
-| `personaje.mjs` | Personaje de 32 x 48 (4 cuadros de carrera y de pie) y retrato de 32 x 32 |
+| `personaje.mjs` | Personaje de 16 x 24 (4 cuadros de carrera y de pie) y retrato de 16 x 16 |
 | `sprites.mjs` | Nubes e íconos |
 | `titulo.mjs` | Pantalla de título con paralaje |
 | `ui.mjs` | Botones, encabezados de nivel y ventanas tipo RPG |
