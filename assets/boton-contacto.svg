@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="48" viewBox="0 0 160 48" shape-rendering="crispEdges" role="img" aria-label="Contacto">
+<title>Contacto</title>
+<defs><linearGradient id="azul" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3349c6"/><stop offset=".16" stop-color="#3349c6"/>
+<stop offset=".16" stop-color="#2a3db3"/><stop offset=".34" stop-color="#2a3db3"/>
+<stop offset=".34" stop-color="#2333a0"/><stop offset=".55" stop-color="#2333a0"/>
+<stop offset=".55" stop-color="#1c2a8c"/><stop offset=".78" stop-color="#1c2a8c"/>
+<stop offset=".78" stop-color="#162277"/><stop offset="1" stop-color="#162277"/>
+</linearGradient></defs>
+<style>
+
+@keyframes parpadeo { 0%, 59% { opacity: 1 } 60%, 100% { opacity: 0 } }
+.parpadeo { animation: parpadeo 1.2s steps(1, end) infinite; }
+@keyframes empujon { 0%, 49% { transform: translateX(0) } 50%, 100% { transform: translateX(3px) } }
+.empujon { animation: empujon .8s steps(1, end) infinite; }
+@keyframes brillo { 0%, 70% { opacity: 1 } 71%, 84% { opacity: .2 } 85%, 100% { opacity: 1 } }
+.brillo { animation: brillo 2.4s steps(1, end) infinite; }
+@keyframes destello { 0%, 85% { opacity: 0 } 86%, 93% { opacity: 1 } 94%, 100% { opacity: 0 } }
+.destello { animation: destello 3s steps(1, end) infinite; opacity: 0; }
+@keyframes salto { 0%, 49% { transform: translateY(0) } 50%, 100% { transform: translateY(-3px) } }
+.salto { animation: salto .9s steps(1, end) infinite; }
+
+@keyframes barrido { 0%, 75% { transform: translateX(0) } 100% { transform: translateX(240px) } }
+.barrido { animation: barrido 3.2s steps(24) infinite; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="4" y="0" width="152" height="48" fill="#120d1f"/><rect x="0" y="4" width="160" height="40" fill="#120d1f"/><rect x="4" y="2" width="152" height="44" fill="#1d469a"/><rect x="2" y="4" width="156" height="40" fill="#1d469a"/><rect x="4" y="2" width="152" height="40" fill="#2f6fd6"/><rect x="2" y="4" width="156" height="36" fill="#2f6fd6"/><rect x="6" y="4" width="148" height="2" fill="#5f9bff"/><rect x="4" y="6" width="2" height="32" fill="#5f9bff"/><rect x="150" y="8" width="2" height="2" fill="#5f9bff"/><rect x="146" y="8" width="2" height="2" fill="#5f9bff"/><clipPath id="cuerpo"><rect x="4" y="4" width="152" height="38"/></clipPath>
+<g clip-path="url(#cuerpo)"><g class="barrido"><path d="M-40 0h16l-24 48h-16z" fill="#fff" opacity=".35"/><path d="M-16 0h6l-24 48h-6z" fill="#fff" opacity=".25"/></g></g><path fill="#120d1f" d="M22 17h14v2h-14zM22 19h4v2h-4zM32 19h4v2h-4zM22 21h2v2h-2zM26 21h2v2h-2zM30 21h2v2h-2zM34 21h2v2h-2zM22 23h2v2h-2zM28 23h2v2h-2zM34 23h2v2h-2zM22 25h2v2h-2zM34 25h2v2h-2zM22 27h14v2h-14z"/><path fill="#f4f1ff" d="M26 19h6v2h-6zM24 21h2v2h-2zM28 21h2v2h-2zM32 21h2v2h-2zM24 23h4v2h-4zM30 23h4v2h-4zM24 25h10v2h-10z"/><defs><path id="t115" d="M2 0h6v2h-6zM14 0h6v2h-6zM24 0h2v2h-2zM32 0h2v2h-2zM36 0h10v2h-10zM50 0h6v2h-6zM62 0h6v2h-6zM72 0h10v2h-10zM86 0h6v2h-6zM0 2h2v2h-2zM8 2h2v2h-2zM12 2h2v2h-2zM20 2h2v2h-2zM24 2h2v2h-2zM32 2h2v2h-2zM40 2h2v2h-2zM48 2h2v2h-2zM56 2h2v2h-2zM60 2h2v2h-2zM68 2h2v2h-2zM76 2h2v2h-2zM84 2h2v2h-2zM92 2h2v2h-2zM0 4h2v2h-2zM12 4h2v2h-2zM20 4h2v2h-2zM24 4h4v2h-4zM32 4h2v2h-2zM40 4h2v2h-2zM48 4h2v2h-2zM56 4h2v2h-2zM60 4h2v2h-2zM76 4h2v2h-2zM84 4h2v2h-2zM92 4h2v2h-2zM0 6h2v2h-2zM12 6h2v2h-2zM20 6h2v2h-2zM24 6h2v2h-2zM28 6h2v2h-2zM32 6h2v2h-2zM40 6h2v2h-2zM48 6h10v2h-10zM60 6h2v2h-2zM76 6h2v2h-2zM84 6h2v2h-2zM92 6h2v2h-2zM0 8h2v2h-2zM12 8h2v2h-2zM20 8h2v2h-2zM24 8h2v2h-2zM30 8h4v2h-4zM40 8h2v2h-2zM48 8h2v2h-2zM56 8h2v2h-2zM60 8h2v2h-2zM76 8h2v2h-2zM84 8h2v2h-2zM92 8h2v2h-2zM0 10h2v2h-2zM8 10h2v2h-2zM12 10h2v2h-2zM20 10h2v2h-2zM24 10h2v2h-2zM32 10h2v2h-2zM40 10h2v2h-2zM48 10h2v2h-2zM56 10h2v2h-2zM60 10h2v2h-2zM68 10h2v2h-2zM76 10h2v2h-2zM84 10h2v2h-2zM92 10h2v2h-2zM2 12h6v2h-6zM14 12h6v2h-6zM24 12h2v2h-2zM32 12h2v2h-2zM40 12h2v2h-2zM48 12h2v2h-2zM56 12h2v2h-2zM62 12h6v2h-6zM76 12h2v2h-2zM86 12h6v2h-6z"/></defs><g><use href="#t115" x="46" y="17" fill="#1d469a"/><use href="#t115" x="44" y="15" fill="#f4f1ff"/></g>
+</svg>

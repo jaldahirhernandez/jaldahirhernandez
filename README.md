@@ -1,96 +1,119 @@
-# Hola, soy Jesús Aldahir 👋
+<a id="menu"></a>
+<p align="center">
+  <img src="assets/titulo.svg" width="840" alt="Pantalla de título: Jesús Aldahir, Ingeniería en Sistemas Computacionales, TecNM · Instituto Tecnológico de Tepic. Presiona start.">
+</p>
+
+<p align="center">
+  <a href="#jugador"><img src="assets/boton-jugador.svg" width="160" alt="Jugador"></a>
+  <a href="#misiones"><img src="assets/boton-misiones.svg" width="160" alt="Misiones"></a>
+  <a href="#inventario"><img src="assets/boton-inventario.svg" width="160" alt="Inventario"></a>
+  <a href="#logros"><img src="assets/boton-logros.svg" width="160" alt="Logros"></a>
+  <a href="#contacto"><img src="assets/boton-contacto.svg" width="160" alt="Contacto"></a>
+</p>
+
+<p align="center">
+  <img src="assets/dialogo.svg" width="840" alt="¡Hola, viajero! Soy Jesús Aldahir Hernández. Estudio Ingeniería en Sistemas Computacionales en el Instituto Tecnológico de Tepic (TecNM). Creo apps web que resuelven problemas reales.">
+</p>
+
+<a id="jugador"></a>
+<a href="#menu"><img src="assets/nivel-1-jugador.svg" width="840" alt="Nivel 1 · Jugador (clic para volver al menú)"></a>
+
+<p align="center">
+  <img src="assets/jugador.svg" width="840" alt="Hoja de personaje. Jesús Aldahir Hernández Medina. Clase: estudiante de Ingeniería en Sistemas. Gremio: TecNM, Tec de Tepic. Región: Tepic, Nayarit, México. Idiomas: español nativo, inglés B1. Poderes: Product Owner, full stack, diseño en Figma, ponente AWS, soporte TI y redes.">
+</p>
+
+<details>
+<summary><b>📜 Abrir el pergamino: sobre mí en texto</b></summary>
+
+<br>
 
 Estudiante de **Ingeniería en Sistemas Computacionales** en el Instituto Tecnológico de Tepic (TecNM). Desarrollo aplicaciones web que resuelven problemas reales de negocios e instituciones, desde el diseño en Figma hasta el despliegue.
 
-- 🔭 Trabajo en el **portal web de la Biblioteca Pública Central Estatal Solón Argüello** como Product Owner y desarrollador full stack.
-- 💈 Construyo un **gestor de citas para una barbería**: reservas sin tarjeta, avisos por WhatsApp y panel con la agenda.
+- 🔭 Desarrollé el **portal web de la Biblioteca Pública Central Estatal Solón Argüello** como Product Owner y desarrollador full stack, en un proyecto externo con apoyo del TecNM Tepic.
+- 🎓 Proyectos escolares: **Studio Lila** (plataforma para un estudio fotográfico) y **eMenú** (pedidos para restaurantes).
+- 💈 Construyo un **gestor de citas para la barbería de un amigo**, como trabajo personal: reservas sin tarjeta, avisos por WhatsApp y panel con la agenda.
 - 🌱 Aprendiendo **Next.js** y arquitectura en la nube con AWS.
 - 🎤 Miembro y ponente del **AWS Student Builder Group** en Tepic.
 - 🌎 Español nativo · Inglés B1.
 
-## 🛠️ Tecnologías
+</details>
 
-**Lenguajes**
+<a id="misiones"></a>
+<a href="#menu"><img src="assets/nivel-2-misiones.svg" width="840" alt="Nivel 2 · Misiones (clic para volver al menú)"></a>
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+<p align="center">
+  <img src="assets/mision-biblioteca.svg" width="416" alt="Proyecto externo con apoyo del TecNM Tepic, completado (2026): Portal Biblioteca Solón Argüello. Actividades, registro de usuarios, inscripciones y catálogo Koha. React, TypeScript, FastAPI, Supabase, Docker, Nginx.">
+  <img src="assets/mision-barberia.svg" width="416" alt="Trabajo personal, en curso (2026): Gestor de citas para la barbería de un amigo. Reservas sin tarjeta, avisos por WhatsApp y agenda para cada barbero. Next.js, TypeScript, PostgreSQL.">
+  <img src="assets/mision-studio-lila.svg" width="416" alt="Proyecto escolar, completado (2025): Studio Lila, estudio fotográfico. Productos, clientes y pedidos del estudio en un solo panel. PHP, MySQL, JavaScript, HTML, CSS.">
+  <img src="assets/mision-emenu.svg" width="416" alt="Proyecto escolar, completado (2025): eMenú, pedidos para restaurantes. Las órdenes pasan de la mesa a la cocina, sin comandas en papel. Java, SQL Server, Azure.">
+</p>
 
-**Frameworks y APIs**
+<p align="center">Más misiones en mi otra cuenta: <a href="https://github.com/AldahirH">@AldahirH</a></p>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+<a id="inventario"></a>
+<a href="#menu"><img src="assets/nivel-3-inventario.svg" width="840" alt="Nivel 3 · Inventario (clic para volver al menú)"></a>
 
-**Bases de datos**
+<p align="center">
+  <img src="assets/inventario.svg" width="840" alt="Inventario. Lenguajes: Java, JavaScript, TypeScript, Python, PHP, SQL, HTML, CSS. Frameworks: React, Next.js, FastAPI, API REST, GraphQL. Bases de datos: PostgreSQL, Supabase, SQL Server, MySQL, MongoDB, Neo4j. Nube y DevOps: AWS, Azure, Docker, Nginx, Git, GitHub. Herramientas: Figma, Postman, Jira, Notion, Draw.io, Excel.">
+</p>
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+<a id="logros"></a>
+<a href="#menu"><img src="assets/nivel-4-logros.svg" width="840" alt="Nivel 4 · Logros (clic para volver al menú)"></a>
 
-**Nube y DevOps**
+<p align="center">
+  <img src="assets/logros.svg" width="840" alt="Logros: PMI Kickoff, Fundamentos de la Dirección de Proyectos Ágiles y de Proyectos Predictivos (Project Management Institute, sep 2026). Introducción a la Ciberseguridad (Cisco Networking Academy, ene 2026).">
+</p>
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<a id="partidas"></a>
+<a href="#menu"><img src="assets/nivel-5-bitacora.svg" width="840" alt="Nivel 5 · Partidas guardadas (clic para volver al menú)"></a>
 
-**Diseño y gestión**
+<p align="center">
+  <a href="#contacto"><img src="assets/partidas.svg" width="840" alt="Experiencia. Soporte Técnico y Redes en el DIF Estatal Nayarit (ago 2025 a may 2026). Miembro y ponente del AWS Student Builder Group (sep a oct 2026): meetup AWS Core Concepts y taller Serverlesspresso. Archivo 3: nueva partida, ¿tu equipo busca a alguien?"></a>
+</p>
 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+<a id="mapa"></a>
+<a href="#menu"><img src="assets/nivel-6-mapa.svg" width="840" alt="Nivel 6 · Mapa de contribuciones (clic para volver al menú)"></a>
 
-## 🚀 Proyectos
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jaldahirhernandez/jaldahirhernandez/output/serpiente-oscura.svg">
+    <img src="https://raw.githubusercontent.com/jaldahirhernandez/jaldahirhernandez/output/serpiente.svg" width="840" alt="Una serpiente recorre mi mapa de contribuciones de GitHub y se come los cuadros">
+  </picture>
+</p>
 
-| Proyecto | Qué resuelve | Tecnologías |
-|---|---|---|
-| **Portal Biblioteca Solón Argüello** *(en curso)* | Consulta de actividades, registro de usuarios, inscripciones y acceso al catálogo Koha de la biblioteca estatal | React, TypeScript, FastAPI, Supabase, Docker |
-| **Gestor de citas para barbería** *(en curso)* | Reservas sin tarjeta, avisos por WhatsApp y agenda para el negocio | Next.js, TypeScript, PostgreSQL |
-| **Studio Lila** | Plataforma para un estudio fotográfico: productos, clientes y pedidos en un solo panel | PHP, MySQL, JavaScript |
-| **eMenú** | Pedidos de restaurante que pasan directo de la mesa a la cocina, sin comandas en papel | Java, SQL Server, Azure |
+<a id="contacto"></a>
+<a href="#menu"><img src="assets/nivel-final-contacto.svg" width="840" alt="Nivel final · Contacto (clic para volver al menú)"></a>
 
-Más proyectos en mi otra cuenta: [@AldahirH](https://github.com/AldahirH).
+<p align="center">
+  <img src="assets/continuar.svg" width="840" alt="¿Continuar? Envía un mensaje para seguir la aventura.">
+</p>
 
-## 💼 Experiencia
+<p align="center">
+  <a href="https://www.linkedin.com/in/jes%C3%BAs-aldahir-hern%C3%A1ndez-medina-623ab1448"><img src="assets/boton-linkedin.svg" width="200" alt="LinkedIn: Jesús Aldahir Hernández Medina"></a>
+  <a href="mailto:jaldahirhernandez@gmail.com"><img src="assets/boton-correo.svg" width="200" alt="Correo: jaldahirhernandez@gmail.com"></a>
+</p>
 
-**Soporte Técnico y Redes**, DIF Estatal Nayarit (2025–2026): mantenimiento y reparación de equipo, cableado y administración de la red, y migración de registros financieros en papel a formato digital.
-
-## 📜 Certificaciones
-
-- PMI Kickoff: Dirección de Proyectos Ágiles y Predictivos — Project Management Institute
-- Introducción a la Ciberseguridad — Cisco Networking Academy
-
-## 📫 Contacto
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jes%C3%BAs_Aldahir_Hern%C3%A1ndez-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jes%C3%BAs-aldahir-hern%C3%A1ndez-medina-623ab1448)
-[![Correo](https://img.shields.io/badge/Correo-jaldahirhernandez%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaldahirhernandez@gmail.com)
+<p align="center"><code>jaldahirhernandez@gmail.com</code></p>
 
 ---
 
 <details>
-<summary><b>🇺🇸 English</b></summary>
+<summary><b>🎮 Player 2 · English</b></summary>
+
+<br>
 
 ### Hi, I'm Jesús Aldahir 👋
 
-**Computer Systems Engineering** student at Instituto Tecnológico de Tepic (TecNM). I build web applications that solve real problems for businesses and institutions, from Figma designs to deployment.
+**Computer Systems Engineering** student at Instituto Tecnológico de Tepic (TecNM), graduating in 2027. I build web applications that solve real problems for businesses and institutions, from Figma designs to deployment.
 
-- 🔭 Product Owner and full stack developer of the **web portal for the Solón Argüello State Public Library** (React, TypeScript, FastAPI).
-- 💈 Building a **barbershop appointment manager**: bookings without a credit card, WhatsApp notifications and a schedule dashboard.
-- 🌱 Learning **Next.js** and cloud architecture on AWS.
+- 🔭 Built the **web portal for the Solón Argüello State Public Library** as Product Owner and full stack developer, an external project with support from TecNM Tepic (React, TypeScript, FastAPI, Supabase, Docker).
+- 💈 Building an **appointment manager for a friend's barbershop**, as personal work: bookings without a credit card, WhatsApp notifications and a schedule dashboard.
+- 🎓 School projects: 📸 **Studio Lila**, a web platform for a photo studio (PHP, MySQL), and 🍽️ **eMenú**, a restaurant ordering system (Java, SQL Server, Azure).
 - 🎤 Member and speaker at the **AWS Student Builder Group** in Tepic.
 - 💼 IT support and networking at DIF Estatal Nayarit (2025–2026).
+- 🏆 PMI Kickoff: Agile and Predictive Project Management · Cisco Introduction to Cybersecurity.
 - 🌎 Spanish (native) · English (B1).
 
 </details>
+
+<p align="center"><sub>Pixel art original, generado con JavaScript desde <a href="generador/">generador/</a>.</sub></p>
